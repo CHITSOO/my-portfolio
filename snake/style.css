@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1a1d23;
+  color: #e8eaed;
+  font-family: "Segoe UI", "Malgun Gothic", sans-serif;
+}
+
+.game {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+h1 {
+  font-size: 2rem;
+  letter-spacing: 0.1em;
+  color: #7bd88f;
+}
+
+.scoreboard {
+  display: flex;
+  gap: 16px;
+  width: 400px;
+}
+
+.score-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px;
+  background: #262a33;
+  border-radius: 8px;
+}
+
+.label {
+  font-size: 0.8rem;
+  color: #9aa0a6;
+}
+
+.value {
+  font-size: 1.5rem;
+  font-weight: bold;
+  font-variant-numeric: tabular-nums;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 400px;
+}
+
+.difficulty {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #9aa0a6;
+}
+
+.difficulty select {
+  padding: 6px 10px;
+  font-size: 0.95rem;
+  color: #e8eaed;
+  background: #262a33;
+  border: 1px solid #333844;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.difficulty select:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  padding: 6px 18px;
+  color: #e8eaed;
+  background: #333844;
+}
+
+.btn-secondary:hover {
+  background: #41475a;
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.paused-title {
+  color: #ffd166;
+}
+
+.board {
+  position: relative;
+  width: 400px;
+  height: 400px;
+}
+
+canvas {
+  display: block;
+  background: #0f1115;
+  border: 2px solid #333844;
+  border-radius: 4px;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: rgba(15, 17, 21, 0.85);
+  border-radius: 4px;
+}
+
+.overlay-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ff6b6b;
+}
+
+.overlay-text {
+  font-size: 1.1rem;
+}
+
+.new-record {
+  color: #ffd166;
+  font-weight: bold;
+}
+
+.btn {
+  padding: 10px 28px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #0f1115;
+  background: #7bd88f;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.1s, background 0.2s;
+}
+
+.btn:hover {
+  background: #95e6a6;
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+.hidden {
+  display: none;
+}
